@@ -2020,6 +2020,23 @@
         ],
         "album_url": "https://open.spotify.com/album/6MAnVURJF79rTyxNela9Cf",
         "image_url": "https://i.scdn.co/image/ab67616d0000b273997743e2adf89db6950d4983",
+        "date_added": "2026-11-22"
+    },
+    {
+        "title": "Wendy Eisenberg",
+        "artist": "Wendy Eisenberg",
+        "year": "2026-04-03",
+        "descriptors": [
+            "folk",
+            "jazzy",
+            "mellow"
+        ],
+        "tracks": [
+            "Meaning Business",
+            "The Ultraworld"
+        ],
+        "album_url": "https://open.spotify.com/album/461pbwQf3k7oOQ43DZjzf5",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273272a63020eaf0549aaec739f",
         "date_added": "2026-11-23"
     }
 ]
