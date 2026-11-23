@@ -2004,5 +2004,22 @@
         "album_url": "https://open.spotify.com/album/59sjtBMpbMO4SdbvtLWCJD",
         "image_url": "https://i.scdn.co/image/ab67616d0000b27351a6b94d7f6656e59f588c18",
         "date_added": "2026-09-05"
+    },
+    {
+        "title": "11 Tracks of Whack",
+        "artist": "Walter Becker",
+        "year": "1994",
+        "descriptors": [
+            "jazzy",
+            "funky",
+            "chintzy"
+        ],
+        "tracks": [
+            "Down in the Bottom",
+            "Girlfriend"
+        ],
+        "album_url": "https://open.spotify.com/album/6MAnVURJF79rTyxNela9Cf",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273997743e2adf89db6950d4983",
+        "date_added": "2026-11-23"
     }
 ]
