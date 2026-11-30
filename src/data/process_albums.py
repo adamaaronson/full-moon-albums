@@ -68,6 +68,7 @@ def read_albums_from_csv(csv_file, json_file=None):
         for row in reader:
             if len(row) == 7:
                 album, artist, year, descriptors, song1, song2, date_added = row
+                country = None
             else:
                 album, artist, year, descriptors, song1, song2, date_added, country = (
                     row
