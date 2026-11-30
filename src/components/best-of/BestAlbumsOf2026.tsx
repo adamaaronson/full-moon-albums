@@ -11,7 +11,7 @@ export default function BestAlbumsOf2026() {
     }, []);
 
     return (
-        <div className="app best-albums-of-year">
+        <div className="app best-albums-of-year best-of-v3">
             <div className="pattern"></div>
             <header className="best-albums-header">
                 <div className="best-albums-header-contents">
@@ -27,14 +27,14 @@ export default function BestAlbumsOf2026() {
                     </p>
                     <p className="best-albums-description">
                         For&nbsp;my&nbsp;favorite albums of all time, check out{' '}
-                        <a href="/full-moon-albums/">Full Moon Albums</a>! And
-                        if you're curious, here's{' '}
+                        <a href="/full-moon-albums/">Full Moon Albums</a>. And
+                        if you're curious, here are my lists from{' '}
                         <a href="/full-moon-albums/#/best-albums-of-2025">
-                            my list from last year
+                            2025
                         </a>{' '}
                         and{' '}
                         <a href="/full-moon-albums/#/best-albums-of-2024">
-                            the year before
+                            2024
                         </a>
                         .
                     </p>

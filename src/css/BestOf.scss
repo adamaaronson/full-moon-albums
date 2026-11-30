@@ -32,6 +32,10 @@
     }
 }
 
+.best-of-v3 .best-albums-header-contents {
+    max-width: 735px;
+}
+
 .best-albums-title {
     font-size: 48px;
 
@@ -87,4 +91,13 @@
             width: 740px;
         }
     }
+}
+
+.best-of-v3 {
+    @media (min-width: 650px) {
+        .album-card {
+            width: 735px;
+        }
+    }
+
 }

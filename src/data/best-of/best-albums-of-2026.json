@@ -414,24 +414,6 @@
         "country": "us"
     },
     {
-        "title": "Alchemical Sisters",
-        "artist": "Alchemical Sisters",
-        "year": "2026",
-        "descriptors": [
-            "big beat",
-            "acid techno",
-            "house"
-        ],
-        "tracks": [
-            "Double Acid",
-            "Did You Know"
-        ],
-        "album_url": "https://open.spotify.com/album/2WM273A8zVW7WbKCZpSLAV",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f224496376a72c04834c0407",
-        "date_added": "2026",
-        "country": "us"
-    },
-    {
         "title": "Spacious Heart",
         "artist": "Anthony Calonico",
         "year": "2026",
@@ -446,6 +428,24 @@
         ],
         "album_url": "https://open.spotify.com/album/0QMm3glvK2LUNZZyz6AQZy",
         "image_url": "https://i.scdn.co/image/ab67616d0000b273cbc7c5ba1e7614b805c9e4c0",
+        "date_added": "2026",
+        "country": "us"
+    },
+    {
+        "title": "Hungry Animal",
+        "artist": "Luke Temple",
+        "year": "2026",
+        "descriptors": [
+            "indie pop",
+            "funky",
+            "soft rock"
+        ],
+        "tracks": [
+            "Clean Living",
+            "Hungry Animal"
+        ],
+        "album_url": "https://open.spotify.com/album/2bDwzSCwrHMlHWGyjInoqb",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273477e4bbee804bb2b880eab4c",
         "date_added": "2026",
         "country": "us"
     }
