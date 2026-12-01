@@ -16,7 +16,8 @@ export default function BestAlbumsOf2026() {
             <header className="best-albums-header">
                 <div className="best-albums-header-contents">
                     <h1 className="best-albums-title">
-                        Best Albums of&nbsp;2026&nbsp;🕺🏻
+                        Best Albums <span className="of">of</span>
+                        {'\u00A0'}2026&nbsp;🕺🏻
                     </h1>
                     <h2 className="best-albums-byline">
                         by <a href="https://aaronson.org">Adam Aaronson</a>
