@@ -198,6 +198,24 @@
         "country": "uk"
     },
     {
+        "title": "Fell Asleep in the Sun",
+        "artist": "After",
+        "year": "2026",
+        "descriptors": [
+            "pop rock",
+            "trip-hop",
+            "chintzy"
+        ],
+        "tracks": [
+            "Metal",
+            "Snowburn"
+        ],
+        "album_url": "https://open.spotify.com/album/1a1i0MjXWGlgZoHUjUxL7D",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2732404145e7496cb2f5a22f2d1",
+        "date_added": "2026",
+        "country": "us"
+    },
+    {
         "title": "dream island",
         "artist": "alyzea",
         "year": "2026",
@@ -234,24 +252,6 @@
         "country": "us"
     },
     {
-        "title": "Only Sun, Only Moon",
-        "artist": "Lockimara",
-        "year": "2026",
-        "descriptors": [
-            "indietronica",
-            "dream pop",
-            "groovy"
-        ],
-        "tracks": [
-            "Tastes Like",
-            "Only Moon"
-        ],
-        "album_url": "https://open.spotify.com/album/7d3DkRBTSsbnFLtNzeWhi4",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273466ece370bba1f0ac6f56571",
-        "date_added": "2026",
-        "country": "canada"
-    },
-    {
         "title": "Animative",
         "artist": "Josh Johnson",
         "year": "2026",
@@ -270,20 +270,56 @@
         "country": "us"
     },
     {
-        "title": "Fell Asleep in the Sun",
-        "artist": "After",
+        "title": "Allison de Groot & Rich Ruth",
+        "artist": "Allison de Groot & Rich Ruth",
         "year": "2026",
         "descriptors": [
-            "pop rock",
-            "trip-hop",
-            "chintzy"
+            "ambient",
+            "electronic",
+            "Americana"
         ],
         "tracks": [
-            "Metal",
-            "Snowburn"
+            "Distance From Then",
+            "Sorgin"
         ],
-        "album_url": "https://open.spotify.com/album/1a1i0MjXWGlgZoHUjUxL7D",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2732404145e7496cb2f5a22f2d1",
+        "album_url": "https://open.spotify.com/album/78GCLznGXkzJVxtllgeNFw",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2731eb0c9068659226f8e9e0fec",
+        "date_added": "2026",
+        "country": "uscanada"
+    },
+    {
+        "title": "Only Sun, Only Moon",
+        "artist": "Lockimara",
+        "year": "2026",
+        "descriptors": [
+            "indietronica",
+            "dream pop",
+            "groovy"
+        ],
+        "tracks": [
+            "Tastes Like",
+            "Only Moon"
+        ],
+        "album_url": "https://open.spotify.com/album/7d3DkRBTSsbnFLtNzeWhi4",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273466ece370bba1f0ac6f56571",
+        "date_added": "2026",
+        "country": "canada"
+    },
+    {
+        "title": "Hungry Animal",
+        "artist": "Luke Temple",
+        "year": "2026",
+        "descriptors": [
+            "sophisti-pop",
+            "funky",
+            "soft rock"
+        ],
+        "tracks": [
+            "Clean Living",
+            "Hungry Animal"
+        ],
+        "album_url": "https://open.spotify.com/album/2bDwzSCwrHMlHWGyjInoqb",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273477e4bbee804bb2b880eab4c",
         "date_added": "2026",
         "country": "us"
     },
@@ -306,6 +342,24 @@
         "country": "us"
     },
     {
+        "title": "Fold",
+        "artist": "Jump Source",
+        "year": "2026",
+        "descriptors": [
+            "house",
+            "techno",
+            "trance"
+        ],
+        "tracks": [
+            "Affect",
+            "Endlessly"
+        ],
+        "album_url": "https://open.spotify.com/album/3c3SAUJ4LrCHGvAOySzfW1",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27323e1bb9ad0ea953f2eb3ed81",
+        "date_added": "2026",
+        "country": "canada"
+    },
+    {
         "title": "Even a Child Can Cover the Sun with a Finger",
         "artist": "FORAGER",
         "year": "2026",
@@ -320,60 +374,6 @@
         ],
         "album_url": "https://open.spotify.com/album/4tinlrYCHycC4t8eCC9yIr",
         "image_url": "https://i.scdn.co/image/ab67616d0000b27330def30e2e09fe3110074f86",
-        "date_added": "2026",
-        "country": "us"
-    },
-    {
-        "title": "Lift",
-        "artist": "TOAST CLUB",
-        "year": "2026",
-        "descriptors": [
-            "jazzy",
-            "funky",
-            "yacht rock"
-        ],
-        "tracks": [
-            "Mean Girl",
-            "Lift Explained"
-        ],
-        "album_url": "https://open.spotify.com/album/2Xl617uwCUcTDU7lEsloqK",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273462794b7dbf4c3d38b48d315",
-        "date_added": "2026",
-        "country": "uk"
-    },
-    {
-        "title": "Extra Stars",
-        "artist": "Gregory Uhlmann",
-        "year": "2026",
-        "descriptors": [
-            "ambient",
-            "jazzy",
-            "electronic"
-        ],
-        "tracks": [
-            "Worms Eye",
-            "Back Scratch"
-        ],
-        "album_url": "https://open.spotify.com/album/05KQ2R3tyBHgqlsbE1t2II",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
-        "date_added": "2026",
-        "country": "us"
-    },
-    {
-        "title": "Frog for Sale",
-        "artist": "Frog",
-        "year": "2026",
-        "descriptors": [
-            "indie pop",
-            "soft rock",
-            "quirky"
-        ],
-        "tracks": [
-            "Best Buy",
-            "Max Von Side-Eye"
-        ],
-        "album_url": "https://open.spotify.com/album/6HqLL64qbss4s7FzIXnXMn",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273f3c33fed0a21d3c24b5abeaa",
         "date_added": "2026",
         "country": "us"
     },
@@ -396,13 +396,49 @@
         "country": "nz"
     },
     {
+        "title": "Extra Stars",
+        "artist": "Gregory Uhlmann",
+        "year": "2026",
+        "descriptors": [
+            "ambient",
+            "jazzy",
+            "electronic"
+        ],
+        "tracks": [
+            "Worms Eye",
+            "Back Scratch"
+        ],
+        "album_url": "https://open.spotify.com/album/05KQ2R3tyBHgqlsbE1t2II",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2736b6aba1434488b32f979955c",
+        "date_added": "2026",
+        "country": "us"
+    },
+    {
+        "title": "Lift",
+        "artist": "TOAST CLUB",
+        "year": "2026",
+        "descriptors": [
+            "jazzy",
+            "funky",
+            "yacht rock"
+        ],
+        "tracks": [
+            "Mean Girl",
+            "Lift Explained"
+        ],
+        "album_url": "https://open.spotify.com/album/2Xl617uwCUcTDU7lEsloqK",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273462794b7dbf4c3d38b48d315",
+        "date_added": "2026",
+        "country": "uk"
+    },
+    {
         "title": "Ricochet",
         "artist": "Snail Mail",
         "year": "2026",
         "descriptors": [
             "indie rock",
-            "dream pop",
-            "groovy"
+            "dreamy",
+            "jangle pop"
         ],
         "tracks": [
             "My Maker",
@@ -410,42 +446,6 @@
         ],
         "album_url": "https://open.spotify.com/album/5b7UrNnuckYDfCp6ZW0Sji",
         "image_url": "https://i.scdn.co/image/ab67616d0000b273e22bac16a37570489587ad5c",
-        "date_added": "2026",
-        "country": "us"
-    },
-    {
-        "title": "Spacious Heart",
-        "artist": "Anthony Calonico",
-        "year": "2026",
-        "descriptors": [
-            "ambient",
-            "jazzy",
-            "art pop"
-        ],
-        "tracks": [
-            "Whispers",
-            "Gray Glow"
-        ],
-        "album_url": "https://open.spotify.com/album/0QMm3glvK2LUNZZyz6AQZy",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273cbc7c5ba1e7614b805c9e4c0",
-        "date_added": "2026",
-        "country": "us"
-    },
-    {
-        "title": "Hungry Animal",
-        "artist": "Luke Temple",
-        "year": "2026",
-        "descriptors": [
-            "indie pop",
-            "funky",
-            "soft rock"
-        ],
-        "tracks": [
-            "Clean Living",
-            "Hungry Animal"
-        ],
-        "album_url": "https://open.spotify.com/album/2bDwzSCwrHMlHWGyjInoqb",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273477e4bbee804bb2b880eab4c",
         "date_added": "2026",
         "country": "us"
     }
