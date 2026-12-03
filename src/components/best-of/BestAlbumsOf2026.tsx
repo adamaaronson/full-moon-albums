@@ -20,7 +20,8 @@ export default function BestAlbumsOf2026() {
                         {'\u00A0'}2026&nbsp;🕺🏻
                     </h1>
                     <h2 className="best-albums-byline">
-                        by <a href="https://aaronson.org">Adam Aaronson</a>
+                        <span className="by">by</span>{' '}
+                        <a href="https://aaronson.org">Adam Aaronson</a>
                     </h2>
                     <p className="best-albums-description">
                         I listened to over 200 albums that came out this year,
